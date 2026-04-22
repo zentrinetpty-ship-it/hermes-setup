@@ -1,0 +1,5 @@
+context_lengths:
+  kimi-k2.5:cloud@http://127.0.0.1:11434/v1: 262144
+  kimi-k2.5:cloud@http://127.0.0.1:11434/v1/: 262144
+  kimi-k2.6:cloud@http://127.0.0.1:11434/v1: 262144
+  kimi-k2.6:cloud@http://127.0.0.1:11434/v1/: 262144

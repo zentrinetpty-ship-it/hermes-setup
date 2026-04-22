@@ -1,0 +1,16 @@
+[Unit]
+Description=Kokoro TTS FastAPI Server
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=%h/.hermes/skills/kokoro-tts/scripts/start-kokoro.sh
+Restart=on-failure
+RestartSec=5
+Environment="KOKORO_PORT=7880"
+Environment="KOKORO_HOST=0.0.0.0"
+Environment="VIRTUAL_ENV=/tmp/kokoro-tts-env"
+Environment="PATH=/tmp/kokoro-tts-env/bin:/usr/local/bin:/usr/bin:/bin"
+
+[Install]
+WantedBy=default.target
